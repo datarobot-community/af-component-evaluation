@@ -18,6 +18,11 @@ subsections. Say what changed and why someone consuming this component would car
 Releases before this file was added are described in the
 [GitHub releases](https://github.com/datarobot-community/af-component-evaluation/releases).
 
+## 11.13.1 - 2026-12-19
+- Raise the minimum `filelock` version from `>=4.2.1` to `>=4.3.0`.
+- Add a minimum version for `httpcore2`: `>=2.10.0`.
+- Add a minimum version for `httpx2`: `>=2.12.0`.
+
 ## 11.13.0 - 2026-11-03
 - Fix go-task flakes
 
